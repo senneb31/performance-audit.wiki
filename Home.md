@@ -20,3 +20,10 @@ Nu ga ik de website analyseren via PageSpeed Insights. Daaruit komt voor mobiel 
  
 <img width="1440" alt="Scherm­afbeelding 2025-04-16 om 10 26 47" src="https://github.com/user-attachments/assets/917f2127-4d49-4b57-b7af-8d34d4104811" />
 
+Nu ga ik de test runnen voor desktop
+
+<img width="1440" alt="Scherm­afbeelding 2025-04-16 om 12 00 27" src="https://github.com/user-attachments/assets/51d5195e-dba7-4f2a-bbef-e345204d0122" />
+
+Ook hier komt een gelijke score naar voren. Helaas is er voor zowel mobiel als desktop geen data van de Chrome User Experience Report beschikbaar.
+
+
